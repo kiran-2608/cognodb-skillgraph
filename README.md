@@ -230,11 +230,4 @@ If CognoDB is unreachable, the API returns a JSON error instead of crashing the 
 
 The included dataset contains realistic candidate, project, company, role and skill relationships. It is intentionally small enough for the CognoDB free tier while being rich enough to demonstrate multi-hop traversal.
 
-## Screenshots
-
-Add screenshots of the running UI here before final submission:
-
-```text
-docs/screenshots/dashboard.png
-docs/screenshots/candidate-detail.png
 ```
